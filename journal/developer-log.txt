@@ -1,0 +1,5 @@
+# Developer log 
+## Day 1 
+ I wrote my first python program
+I installed python git vscode  and vreated my first git commit
+ first commit  "create AVE welcome program"
